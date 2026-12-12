@@ -1,0 +1,46 @@
+{
+  "name": "@fm/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.json",
+    "lint": "eslint .",
+    "test": "vitest run --passWithNoTests",
+    "shot": "node scripts/shot.mjs",
+    "e2e": "node e2e/demo.mjs"
+  },
+  "dependencies": {
+    "@fm/domain": "workspace:*",
+    "@fm/gst": "workspace:*",
+    "@fm/money": "workspace:*",
+    "@fm/ui-tokens": "workspace:*",
+    "@fontsource-variable/inter": "^5.1.0",
+    "@tanstack/react-query": "^5",
+    "@tanstack/react-router": "^1.92.0",
+    "echarts": "^5.5.1",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9",
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9",
+    "eslint-plugin-react-hooks": "^5",
+    "globals": "^17.15.0",
+    "playwright": "^1.49.1",
+    "tailwindcss": "^4.0.0",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}

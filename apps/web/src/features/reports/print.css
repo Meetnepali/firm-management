@@ -1,0 +1,22 @@
+/* Print: only the report (title, firm, period, table). Scoped to pages that contain a [data-report] element. */
+@media print {
+  body:has([data-report]) aside,
+  body:has([data-report]) [data-no-print] {
+    display: none !important;
+  }
+  body:has([data-report]),
+  body:has([data-report]) #root,
+  body:has([data-report]) #root > div,
+  body:has([data-report]) main {
+    height: auto !important;
+    min-width: 0 !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+  body:has([data-report]) [data-report] {
+    padding: 0 !important;
+  }
+  @page {
+    margin: 12mm;
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "firm-management",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "dev": "corepack pnpm --filter @fm/web dev",
+    "build": "corepack pnpm --filter @fm/web build",
+    "typecheck": "corepack pnpm -r typecheck",
+    "test": "corepack pnpm -r test",
+    "lint": "corepack pnpm -r lint",
+    "format": "prettier --write \"apps/*/src/**/*.{ts,tsx,css}\" \"packages/*/src/**/*.ts\"",
+    "e2e": "corepack pnpm --filter @fm/web e2e"
+  },
+  "devDependencies": {
+    "prettier": "^3"
+  }
+}
